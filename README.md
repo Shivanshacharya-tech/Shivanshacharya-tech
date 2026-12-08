@@ -28,7 +28,7 @@ I'm actively learning deeper generative AI concepts (transformers, RAG, LLM APIs
 
 ## Projects
 
-###1. Phishing Detection System
+### 1. Phishing Detection System
 FastAPI + ML classifier trained on the UCI Phishing Websites Dataset, with a full SOC-dashboard-style frontend and Dockerized deployment.
 - Built a dynamic 30-feature prediction form wired to a live model
 - Debugged real integration issues: payload shape mismatches, static file mounting, `predict_proba` errors, browser caching
@@ -36,7 +36,7 @@ FastAPI + ML classifier trained on the UCI Phishing Websites Dataset, with a ful
 
 `Python` `FastAPI` `Scikit-Learn` `Docker` `HTML/CSS/JS`
 
-###2. Weather Forecasting App
+### 2. Weather Forecasting App
 Deployed weather app with a clean, usable interface.
 ?? [Live](https://shivanshforecast.netlify.app/)
 
@@ -63,11 +63,7 @@ Data pipeline and prediction project combining Pandas, SQL, and a FastAPI-served
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Shivanshacharya-tech&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
-[![](https://komarev.com/ghpvc/?username=Shivanshacharya-tech&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
----
 
 ## Find me
 
